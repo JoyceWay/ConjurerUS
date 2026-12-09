@@ -1,0 +1,10 @@
+# The B2A pages live at agent.conjurer.us (canonical). The copies under
+# conjurer.us/agent/ redirect there so there is only one address.
+# agent.conjurer.us is a separate deployment rooted at agent/, so these
+# rules do not apply to it.
+/agent                       https://agent.conjurer.us/                 301
+/agent/                      https://agent.conjurer.us/                 301
+/agent/index.html            https://agent.conjurer.us/                 301
+/agent/sell-to-agents        https://agent.conjurer.us/sell-to-agents   301
+/agent/sell-to-agents.html   https://agent.conjurer.us/sell-to-agents   301
+/agent/*                     https://agent.conjurer.us/:splat           301
