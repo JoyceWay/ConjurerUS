@@ -1,9 +1,11 @@
 # conjurer.us — llms.txt
 # 召唤师主城 · The Conjurer's Main City (temporary directory)
-# Last updated: 2026-12-08
+# Last updated: 2026-12-13
 
 > conjurer.us is the hub (temporary directory for now). Three buildings are open: the arsenal in the OS, the strategy in Agent, the styles in Design.
 > 主城是总目录（目前为临时目录）：武在 OS，策略在 Agent，设计在 Design。
+> 见习召唤师。白天拆系统，深夜讲故事。 / Apprentice Conjurer. Taking systems apart by day, telling stories by night.
+> Part of Apprentice Conjurer's sites: conjurerlab.com (home), aisummoner.com, hustleaesthete.com, conjurer.us.
 
 ## Buildings (open now)
 

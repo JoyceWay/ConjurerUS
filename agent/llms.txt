@@ -3,6 +3,8 @@
 
 > agent.conjurer.us is where selling to agents lives: the B2A strategy, the four-domain deployment, SWOT, four phases, and the knowledge bridge. All crawler technology lives here.
 > 这里是卖给 agent 的战略页：四大域名战区、SWOT、四阶段作战室、知识桥。所有爬虫类技术都在这一页。
+> 见习召唤师。白天拆系统，深夜讲故事。 / Apprentice Conjurer. Taking systems apart by day, telling stories by night.
+> Part of Apprentice Conjurer's sites: conjurerlab.com (home), aisummoner.com, hustleaesthete.com, conjurer.us.
 
 ## Pages
 
