@@ -30,7 +30,15 @@
   .motto .en{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-size:18px;letter-spacing:0;color:var(--stone)}
   .motto .op{display:block;margin-top:8px;font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--amber)}
   .motto + .sub{margin-top:22px}
-  @media (max-width:640px){h1{font-size:42px}.go h2{font-size:22px}}
+  .sign{margin:22px 0 12px;padding-top:20px;border-top:1px solid var(--line);font-size:13.5px;letter-spacing:.04em;color:var(--ivory)}
+  .sign .en{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-size:15px;letter-spacing:0;color:var(--stone)}
+  .eco{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 26px}
+  .eco a{display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--ivory);font-size:13px;text-decoration:none}
+  .eco a:hover{color:var(--cyan)}
+  .eco .k{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.12em;color:var(--stone)}
+  .eco a[aria-current]{color:var(--amber)}
+  .eco a[aria-current] .k{color:var(--amber)}
+  @media (max-width:640px){h1{font-size:42px}.go h2{font-size:22px}.eco{display:grid;grid-template-columns:1fr 1fr;gap:14px 10px}}
 </style>
 </head>
 <body>
@@ -60,6 +68,13 @@
     <div class="foot">
       <div>苟富贵，勿相忘 · 🔮 见习召唤师 <a href="https://x.com/HustleAesthete" target="_blank" rel="noopener noreferrer">@HustleAesthete</a> · <a href="mailto:hello@conjurer.us">hello@conjurer.us</a></div>
       <div>临时目录 · Temporary directory · Agent 入口 <a href="/llms.txt">llms.txt</a></div>
+      <p class="sign">见习召唤师。白天拆系统，深夜讲故事。<span class="en">Apprentice Conjurer. Taking systems apart by day, telling stories by night.</span></p>
+      <nav class="eco" aria-label="见习召唤师的站点 · Apprentice Conjurer's sites">
+        <a href="https://conjurerlab.com"><span class="k">主站 · Home</span>ConjurerLab</a>
+        <a href="https://aisummoner.com"><span class="k">夜读 · Night reading</span>AISummoner</a>
+        <a href="https://hustleaesthete.com"><span class="k">拆解 · Case studies</span>HustleAesthete</a>
+        <a href="https://conjurer.us" aria-current="page"><span class="k">工具 · Tools</span>conjurer.us</a>
+      </nav>
     </div>
   </div>
 </body>
